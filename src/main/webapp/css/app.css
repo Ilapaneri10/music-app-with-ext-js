@@ -1,0 +1,50 @@
+/* Funky Login Window Styles */
+.funky-login-window .x-window-header {
+    background-color: rgba(15, 15, 15, 0.8) !important;
+    border-bottom: 1px solid #ff00ff; /* Neon pink border */
+}
+
+.funky-login-window .x-window-header .x-title-text {
+    color: #00ffff; /* Neon cyan text */
+    text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff;
+}
+
+.funky-login-body {
+    background-color: rgba(15, 15, 15, 0.8) !important;
+    backdrop-filter: blur(5px); /* Frosted glass effect */
+    color: #fff;
+}
+
+.funky-login-body .x-form-item-label {
+    color: #00ffff; /* Neon cyan labels */
+    text-shadow: 0 0 3px #00ffff;
+}
+
+.funky-login-body .x-form-text,
+.funky-login-body .x-form-trigger {
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 1px solid #00ffff;
+    color: #fff;
+}
+
+.funky-login-body .x-btn {
+    background-color: #ff00ff; /* Neon pink button */
+    border-color: #ff00ff;
+    color: #fff;
+    text-shadow: 0 0 5px #fff;
+}
+
+.funky-login-body .x-btn:hover {
+    background-color: #e600e6;
+    border-color: #e600e6;
+}
+
+.funky-login-body .link-forgot-password {
+    color: #00ffff;
+}
+
+.funky-login-body .x-component-docked {
+    color: #fff !important;
+    font-weight: bold !important;
+    text-shadow: 0 0 5px #fff;
+}
