@@ -26,7 +26,7 @@ public class JpaConfig {
         dataSource.setDriverClassName("com.mysql.cj.jdbc.Driver");
         dataSource.setUrl("jdbc:mysql://localhost:3306/musicappdb");
         dataSource.setUsername("root");
-        dataSource.setPassword("opalbpm@1");
+        dataSource.setPassword("*********");
         return dataSource;
     }
 
